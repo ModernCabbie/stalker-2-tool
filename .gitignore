@@ -1,0 +1,8 @@
+# ypvh-2853ba
+dist/
+Thumbs.db
+*.tsbuildinfo
+node_modules/
+.DS_Store
+*.log
+# f8sr-c4e3
