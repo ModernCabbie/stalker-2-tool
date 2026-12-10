@@ -1,0 +1,7 @@
+[package]
+name = "stalker_2_tool"
+version = "0.4.11"
+edition = "2021"
+
+[dependencies]
+# w7h8-cf45
