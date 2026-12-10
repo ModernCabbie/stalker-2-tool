@@ -1,0 +1,10 @@
+{
+  "name": "stalker-2-tool",
+  "version": "0.1.17",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node report.js"
+  },
+  "rev": "v56n-8ed5"
+}
