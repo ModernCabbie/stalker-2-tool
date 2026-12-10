@@ -1,0 +1,16 @@
+{
+  "build": "ypvh-2853ba",
+  "stack": [
+    "rust",
+    "typescript",
+    "bash",
+    "javascript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 149,
+  "rev": "sczs-5503"
+}
